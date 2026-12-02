@@ -10,7 +10,6 @@ Cards uses these open source parts. The full license texts are in the app (Setti
 | Kotlin standard library | 2.0.21 | Apache 2.0 | kotlinlang.org |
 | kotlinx.coroutines | 1.7.3 | Apache 2.0 | github.com/Kotlin/kotlinx.coroutines |
 | Guava ListenableFuture | 1.0 | Apache 2.0 | github.com/google/guava |
-| Tabler Icons | — | MIT | tabler.io/icons |
 | Lato font | — | SIL Open Font License 1.1 | latofonts.com |
 
-The list comes from the build's dependency report (`releaseRuntimeClasspath`).
+The list comes from the build's dependency report (`releaseRuntimeClasspath`). The app icon and all other icons are original to Tintako.
